@@ -7,7 +7,8 @@ topics:
   - liquid
   - reactrouter
   - architecture
-published: false
+published: true
+published_at: "2026-12-09 08:00"
 ---
 
 ## はじめに
