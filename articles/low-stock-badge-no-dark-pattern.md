@@ -7,7 +7,8 @@ topics:
   - ux
   - ecommerce
   - darkpattern
-published: false
+published: true
+published_at: "2026-12-30 08:00"
 ---
 
 ## はじめに
