@@ -1,5 +1,5 @@
 ---
-title: "Theme App Extension の Liquid を Vitest でテストする：liquidjs と本物の Shopify の差を埋める"
+title: "Shopify アプリの Liquid を Vitest でテストする：liquidjs と本物の差を埋める"
 emoji: "🧪"
 type: "tech"
 topics:
