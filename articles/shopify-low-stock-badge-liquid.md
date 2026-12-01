@@ -7,7 +7,7 @@ topics:
   - liquid
   - javascript
   - ecommerce
-published: false
+published: true
 ---
 
 ## はじめに
