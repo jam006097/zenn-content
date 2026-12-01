@@ -8,7 +8,8 @@ topics:
   - vitest
   - typescript
   - testing
-published: false
+published: true
+published_at: "2026-12-16 08:00"
 ---
 
 ## はじめに
