@@ -7,7 +7,8 @@ topics:
   - liquid
   - themeappextension
   - vitest
-published: false
+published: true
+published_at: "2027-02-03 08:00"
 ---
 
 ## はじめに
