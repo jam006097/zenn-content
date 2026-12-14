@@ -172,4 +172,4 @@ expect(await badge.evaluate((el) => getComputedStyle(el).animationName)).toBe("n
 - 端末の設定で動かないことは、テーマエディタの中だけで教える（Liquid は文を用意し、JS が `matchMedia` で見る）
 - 決まりはテストで固める
 
-アプリは無料で公開しています。気になった方は Shopify App Store で「在庫わずかバッジ」と検索してみてください。
+アプリは無料で公開しています。気になった方は Shopify App Store で「在庫わずかバッジ」（英語では Low Stock Badge）と検索してみてください。
