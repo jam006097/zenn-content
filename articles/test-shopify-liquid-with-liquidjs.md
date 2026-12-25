@@ -9,7 +9,6 @@ topics:
   - typescript
   - testing
 published: true
-published_at: "2027-01-20 08:00"
 ---
 
 ## はじめに
