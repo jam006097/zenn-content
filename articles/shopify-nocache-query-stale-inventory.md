@@ -90,7 +90,7 @@ performance
 ## まとめ
 
 - `?nocache=` を付けても、Shopify の商品ページが最新になるとは限らない
-- 在庫数は、変えてから新しくなるまで数秒〜数十秒かかることがある
+- 在庫数は、変えてから新しくなるまで数秒〜数十秒かかることがある（私の測定では4〜38秒）
 - 「最新のはず」の URL も、本当に描画し直されたかをヘッダーで確かめる
 
 在庫数を見せるなら、少し遅れることを前提に作るのが安全です。私が作っている無料の Shopify アプリ「[在庫わずかバッジ](https://apps.shopify.com/shopify-application-568?utm_source=zenn&utm_medium=article&utm_campaign=nocache)」でも、使い方のページに「反映に1分ほどかかることがある」と書いています。
